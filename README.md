@@ -19,7 +19,7 @@ python3 replay.py
 
 ![Example run](example.png)
 
-[Field guide](https://blog.thall.site/posts/openshift-vm-unresponsive-alert/) · [Thomas Hall](https://github.com/thomasphall)
+[Field guide](https://thomasphall.github.io/posts/openshift-vm-unresponsive-alert/) · [Thomas Hall](https://github.com/thomasphall)
 
 Personal project. Linked articles and excerpts by Thomas Hall are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
